@@ -1,0 +1,6 @@
+SUPERSTORE SALES ANALYSIS (2021–2022) - Key Insights
+
+1. The West region recorded the highest total sales across the two-year period.
+2. Technology category contributed the largest share of sales, surpassing Furniture and Office Supplies.
+3. Seasonal spikes in sales were observed in Q4 each year, indicating strong year-end demand.
+4. Some months showed negative profit margins, suggesting discount-heavy promotions or high costs in those periods.

@@ -1,0 +1,201 @@
+Order Date,Region,Category,Sales,Profit
+2021-04-13,West,Technology,852.63,-126.46
+2022-03-12,South,Furniture,72.11,263.29
+2021-09-28,South,Technology,823.75,46.06
+2021-04-17,West,Furniture,317.76,-70.88
+2021-03-13,Central,Technology,162.26,29.57
+2022-12-02,West,Office Supplies,711.9,290.02
+2021-01-21,Central,Furniture,647.5,46.31
+2022-09-07,East,Furniture,883.6,-35.62
+2021-05-02,East,Furniture,748.32,116.7
+2022-04-12,East,Furniture,813.31,-79.93
+2021-08-03,South,Technology,317.93,-162.07
+2021-11-27,East,Furniture,218.57,-135.56
+2022-04-04,Central,Office Supplies,763.08,-135.98
+2021-03-29,East,Office Supplies,816.49,-124.05
+2022-01-08,West,Furniture,990.98,-130.59
+2021-04-10,West,Office Supplies,441.99,120.44
+2022-10-26,South,Furniture,403.42,-109.06
+2021-05-11,West,Furniture,787.59,-27.17
+2022-10-24,Central,Office Supplies,373.76,248.39
+2021-11-05,East,Furniture,934.22,36.98
+2021-12-10,South,Office Supplies,865.49,133.78
+2022-05-07,East,Technology,457.54,-113.84
+2022-02-18,East,Furniture,763.33,-103.86
+2022-01-21,Central,Technology,766.82,-179.57
+2021-07-11,West,Office Supplies,147.97,-115.53
+2021-10-04,West,Technology,907.43,-60.7
+2021-06-10,East,Technology,529.99,-111.49
+2022-04-05,South,Office Supplies,835.13,-155.65
+2021-11-10,West,Technology,354.05,-139.68
+2021-01-22,South,Technology,900.75,30.39
+2021-09-10,West,Office Supplies,419.74,-96.83
+2022-07-15,South,Technology,60.3,-17.87
+2022-04-20,Central,Office Supplies,910.11,51.71
+2021-02-28,South,Technology,136.72,145.2
+2022-05-26,Central,Office Supplies,353.35,-180.34
+2022-11-13,Central,Office Supplies,952.56,199.71
+2022-04-21,South,Technology,953.08,113.95
+2022-12-01,Central,Technology,594.77,-159.12
+2021-07-09,East,Technology,650.25,236.79
+2022-11-18,Central,Furniture,476.02,260.44
+2022-07-17,West,Furniture,328.55,-169.46
+2022-07-21,South,Furniture,362.23,-61.56
+2021-09-01,East,Office Supplies,688.89,203.1
+2022-05-20,South,Technology,764.76,174.13
+2021-05-11,West,Office Supplies,802.0,-107.74
+2022-04-30,West,Furniture,800.14,-95.33
+2022-10-09,West,Technology,136.65,-14.76
+2021-01-21,Central,Office Supplies,519.7,42.26
+2021-06-16,Central,Technology,104.68,109.13
+2021-10-01,South,Office Supplies,572.05,-15.54
+2022-01-23,South,Technology,469.45,31.27
+2022-08-24,East,Furniture,893.32,173.74
+2021-11-12,East,Furniture,383.37,-181.66
+2021-01-14,South,Technology,161.21,-73.78
+2021-08-30,Central,Office Supplies,185.84,156.67
+2021-12-12,West,Furniture,773.44,247.6
+2022-07-19,South,Furniture,637.31,55.84
+2021-12-06,East,Furniture,146.07,66.06
+2021-04-02,Central,Technology,129.9,-146.41
+2022-01-02,South,Technology,715.92,23.71
+2022-03-31,South,Office Supplies,119.12,66.31
+2022-03-04,Central,Office Supplies,830.77,-78.76
+2022-05-24,South,Office Supplies,720.93,-65.38
+2021-02-04,Central,Technology,127.28,-11.36
+2021-07-25,West,Technology,130.6,-189.96
+2021-03-22,Central,Office Supplies,987.31,-38.96
+2022-07-16,Central,Office Supplies,405.56,-94.28
+2022-01-23,Central,Technology,402.11,-36.25
+2021-01-02,South,Office Supplies,822.16,-140.12
+2022-01-25,South,Furniture,949.89,245.26
+2022-07-20,Central,Technology,986.7,96.8
+2021-04-16,South,Office Supplies,765.71,139.55
+2022-04-22,East,Technology,407.45,194.59
+2022-12-04,East,Furniture,129.33,49.22
+2022-02-06,South,Technology,788.29,-156.54
+2022-12-31,South,Technology,580.48,68.55
+2022-07-10,Central,Technology,453.01,93.42
+2021-06-11,West,Technology,911.04,172.72
+2021-07-21,South,Furniture,155.64,15.83
+2021-09-27,East,Technology,517.99,-136.21
+2021-09-28,Central,Technology,60.79,-58.11
+2022-04-01,South,Office Supplies,495.23,-18.46
+2022-04-07,East,Technology,103.49,122.96
+2022-12-28,East,Office Supplies,162.88,85.39
+2021-09-09,West,Furniture,161.65,-21.95
+2022-12-03,Central,Furniture,666.75,293.26
+2021-10-23,Central,Furniture,758.74,102.89
+2022-12-26,West,Furniture,604.2,-81.39
+2022-12-21,West,Office Supplies,964.06,-149.11
+2021-12-04,Central,Technology,406.13,-123.57
+2021-02-22,Central,Furniture,321.43,-77.02
+2021-08-05,South,Technology,875.17,-119.66
+2021-07-07,South,Office Supplies,262.42,-106.72
+2022-01-15,West,Office Supplies,965.06,-57.45
+2022-05-08,South,Office Supplies,61.55,-113.31
+2021-02-10,East,Furniture,971.38,248.38
+2021-06-06,South,Technology,91.0,-159.88
+2021-01-15,South,Technology,896.59,62.26
+2021-03-06,East,Technology,551.32,5.2
+2022-06-05,West,Office Supplies,993.32,291.19
+2021-12-10,East,Furniture,120.11,-143.98
+2021-05-09,South,Office Supplies,576.16,-1.07
+2022-10-10,West,Office Supplies,970.84,284.74
+2022-04-17,South,Technology,546.94,232.75
+2021-03-04,East,Office Supplies,647.93,208.54
+2021-05-19,East,Technology,710.96,-71.05
+2022-05-14,South,Furniture,481.81,-114.56
+2022-08-16,Central,Technology,646.18,134.32
+2022-01-27,Central,Furniture,605.1,264.69
+2022-11-06,East,Technology,906.1,78.38
+2022-02-23,East,Office Supplies,93.17,85.81
+2021-10-16,Central,Office Supplies,316.92,-60.01
+2022-01-14,Central,Furniture,952.89,184.75
+2022-05-05,South,Furniture,895.75,-106.48
+2021-08-19,South,Furniture,482.87,-38.16
+2021-02-10,Central,Technology,639.13,12.72
+2021-01-28,South,Technology,313.51,53.81
+2021-05-15,South,Furniture,228.72,-78.8
+2021-07-20,West,Office Supplies,490.51,-142.58
+2021-02-02,South,Technology,385.68,105.31
+2021-02-17,East,Technology,604.47,-55.68
+2022-05-18,South,Technology,123.85,90.62
+2022-02-11,South,Furniture,975.68,-122.82
+2022-07-28,Central,Furniture,986.9,40.57
+2022-12-29,East,Furniture,713.25,66.29
+2021-04-09,South,Furniture,559.29,-174.09
+2022-11-15,South,Furniture,344.05,-31.7
+2022-12-27,West,Office Supplies,823.11,-132.79
+2022-07-01,South,Office Supplies,700.49,-168.31
+2022-09-05,South,Furniture,204.49,294.98
+2022-04-07,West,Technology,915.38,-38.82
+2022-10-05,Central,Furniture,831.41,204.94
+2021-01-05,South,Office Supplies,952.31,-72.68
+2021-08-06,West,Office Supplies,739.43,140.75
+2022-05-18,East,Technology,632.74,180.11
+2022-02-02,Central,Office Supplies,447.33,97.82
+2022-01-28,East,Furniture,936.09,35.79
+2021-07-26,East,Technology,872.76,5.92
+2021-01-15,West,Furniture,92.96,-25.57
+2022-07-08,South,Furniture,75.05,264.76
+2022-04-06,West,Technology,407.64,215.31
+2022-11-22,West,Furniture,820.03,282.51
+2022-07-29,West,Office Supplies,987.91,-137.85
+2021-08-29,West,Furniture,192.9,165.43
+2022-07-18,Central,Technology,614.42,269.17
+2021-04-06,South,Technology,411.85,-109.38
+2022-04-30,East,Technology,971.42,-166.75
+2022-02-11,East,Furniture,850.01,170.56
+2021-08-19,South,Technology,846.41,87.24
+2022-10-17,East,Technology,495.26,220.91
+2021-06-20,South,Furniture,444.08,-130.11
+2022-06-25,East,Office Supplies,309.74,197.63
+2021-02-05,West,Furniture,103.56,-99.19
+2022-06-09,East,Technology,871.49,-118.17
+2021-06-09,South,Technology,822.26,-117.87
+2022-11-30,South,Furniture,999.73,207.29
+2021-08-31,South,Office Supplies,996.8,132.6
+2021-03-27,South,Technology,577.66,61.53
+2022-08-01,South,Technology,780.54,-20.58
+2022-11-13,Central,Technology,947.53,238.6
+2022-07-11,Central,Furniture,857.17,-3.78
+2022-07-28,East,Technology,284.98,208.3
+2022-10-08,South,Office Supplies,478.02,19.57
+2021-01-28,East,Technology,172.7,-11.53
+2022-09-12,South,Technology,956.35,31.34
+2022-07-10,South,Office Supplies,625.87,-49.31
+2021-12-06,Central,Technology,267.21,173.8
+2021-11-27,Central,Furniture,688.12,51.36
+2022-10-02,West,Furniture,637.22,-83.89
+2022-05-21,Central,Furniture,390.25,249.79
+2021-12-14,West,Office Supplies,157.88,-8.05
+2022-04-18,West,Technology,687.99,71.78
+2021-08-19,West,Furniture,544.29,253.24
+2021-07-09,West,Office Supplies,783.7,112.12
+2021-08-13,West,Technology,544.16,-141.55
+2022-01-20,East,Office Supplies,859.57,269.92
+2022-01-12,Central,Furniture,574.31,113.85
+2021-10-10,West,Furniture,582.89,-32.55
+2022-09-25,South,Furniture,882.82,-130.36
+2022-09-20,Central,Office Supplies,433.31,197.01
+2021-09-16,Central,Office Supplies,177.31,110.04
+2021-12-25,West,Furniture,77.34,66.73
+2022-12-11,East,Office Supplies,767.38,246.95
+2022-04-01,West,Furniture,639.29,194.3
+2022-02-15,East,Furniture,718.88,-124.16
+2022-10-11,South,Technology,252.32,-44.14
+2021-11-14,Central,Office Supplies,179.55,-75.76
+2022-11-08,South,Furniture,63.82,171.97
+2021-08-13,East,Furniture,383.06,-183.23
+2021-08-22,East,Office Supplies,610.42,84.94
+2022-11-15,South,Technology,422.63,181.23
+2022-10-26,East,Technology,465.6,238.38
+2022-01-09,South,Furniture,908.95,-28.96
+2022-11-03,Central,Office Supplies,380.84,210.63
+2022-08-31,South,Technology,538.29,-144.68
+2022-04-17,Central,Office Supplies,794.47,223.23
+2021-08-21,South,Office Supplies,426.72,-136.26
+2022-11-23,East,Furniture,640.98,-1.36
+2021-04-23,South,Technology,869.25,198.65
+2022-05-12,East,Furniture,952.04,-125.04
